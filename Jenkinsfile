@@ -4,7 +4,7 @@ pipeline {
     environment {
         DOCKER_IMAGE = 'ci-cd-nodejs-hello-world'
         DOCKER_TAG = 'latest'
-        GITHUB_REPO = 'https://github.com/sarawut2001/Test-Hello-World.git'
+        GITHUB_REPO = 'https://github.com/sarawut2001/nodejs-ci-cd-lab.git'
         DOCKER_USERNAME = 'sarawut2001'
     }
 
